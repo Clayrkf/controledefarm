@@ -1,0 +1,37 @@
+
+## 🎨 Tema
+
+- **Cor Primária:** Verde Neon (#00FF66)
+- **Fundo:** Preto Fosco (#0D0D0D)
+- **Estilo:** GTA RP Moderno
+
+## 💾 Dados
+
+Todos os dados são salvos automaticamente no **LocalStorage** do navegador, então você não perde as informações ao fechar a página.
+
+## 📱 Responsivo
+
+O painel funciona perfeitamente em:
+- 📱 Celulares
+- 📱 Tablets
+- 💻 Desktops
+
+## 🔧 Configurações
+
+Você pode personalizar:
+- Valor por rota
+- Metas diárias e semanais
+- Porcentagens de divisão
+- Bônus VIP FAC
+
+## 👨‍ Desenvolvido por
+
+Sistema criado para o grupo WINCHESTER de GTA RP.
+
+## 📄 Licença
+
+Uso exclusivo para o grupo WINCHESTER.
+
+---
+
+**🟩 WINCHESTER - Stronger Together**
